@@ -2,11 +2,20 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.4 — Phase XLVII: command-line and filesystem culture
+
+- [x] [Command-line history](de-imperiis-et-scriniis-1954-2026.md)
+- [x] [Command gallery](command-gallery-1970-2026.md)
+- [x] [Bounded composition study](../specifications/IMPERIVM-shell-study.md)
+- [ ] TABVLA desktop and human-computer interaction (suggested XLVIII)
+
+Documentation only; no implementation, on-disk format, new OS ABI, CI or CANON promotion.
+
 ## 5.3 — Phase XLVI: developer workbench history
 
 - [x] [Developer tool history](officina-programmatorum-1954-2026.md)
 - [x] [Text workbench gallery](workbench-gallery-1954-2026.md)
-- [ ] Command interpreters and filesystem culture (suggested XLVII)
+- [x] Command interpreters and filesystem culture (Phase XLVII)
 
 Documentation only; no editor, debugger, protocol, CI or CANON promotion.
 
