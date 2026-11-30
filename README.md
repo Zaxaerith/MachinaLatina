@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LIV — CIVILITAS DIGITALIS MMXXVI
+
+[2026 civilization overview](docs/civilitas-digitalis-2026.md), [three daily lives](docs/civilitas-daily-lives-2026.md) and [consistency review / third-pass proposal](docs/civilitas-consistency-2026.md) close the second topical pass (XLIII–LIV). They distinguish world assumptions, archival code, bounded paper contracts, speculative products and future scenarios. DRAFT synthesis; no new CANON, implementation, CI or release.
+
 ## Phase LIII — LEXICON TECHNICVM LATINO-GRAECVM
 
 [Technical lexicon](docs/lexicon/lexicon-technicum-latino-graecum.md), [terminology audit](docs/lexicon/terminology-audit.md) and [naming study](specifications/technical-naming-study.md) distinguish existing syntax, brands, Latin lemmas, Greek comparators and proposed coinages. DRAFT; no renaming, parser, COS changes, CI or CANON promotion.

@@ -2,12 +2,21 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.11 — Phase LIV: 2026 civilization synthesis
+
+- [x] [2026 civilization overview](civilitas-digitalis-2026.md)
+- [x] [Three daily lives](civilitas-daily-lives-2026.md)
+- [x] [Targeted consistency review and third-pass proposal](civilitas-consistency-2026.md)
+- [ ] Suggested LV: Magna M64 privilege and ABI foundations
+
+Second topical pass complete; technical specifications remain incomplete. Documentation only; no implementation, CI, release or CANON promotion.
+
 ## 5.10 — Phase LIII: technical lexicon and naming
 
 - [x] [Technical lexicon](lexicon/lexicon-technicum-latino-graecum.md)
 - [x] [Terminology audit](lexicon/terminology-audit.md)
 - [x] [Naming study](../specifications/technical-naming-study.md)
-- [ ] 2026 computing civilization overview and consistency review (suggested LIV)
+- [x] 2026 computing civilization overview and consistency review (Phase LIV)
 
 Documentation only; no syntax renaming, character assignments, implementation, CI or CANON promotion.
 
