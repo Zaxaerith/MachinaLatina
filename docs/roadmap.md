@@ -2,13 +2,23 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.7 — Phase L: game and electronic entertainment history
+
+- [x] [Game history](historia-lvdorum-electronicorum-1972-2026.md)
+- [x] [Fictional game catalogue](games/catalogue-1972-2026.md)
+- [x] [Five console generation exhibits](games/console-generations.md)
+- [x] [Preservation and native-port study](../specifications/LVDVS-preservation-study.md)
+- [ ] Search engines, portals, communities and social networks (suggested LI)
+
+Documentation only; no game assets, ROMs, emulator, recompiler, CI or CANON promotion.
+
 ## 5.6 — Phase XLIX: office software and publishing history
 
 - [x] [Office history](de-actis-et-libris-1975-2026.md)
 - [x] [Office gallery](office-gallery-1981-2026.md)
 - [x] [Logical interchange study](../specifications/office-interchange-study.md)
 - [x] [Bounded workbook calculation study](../specifications/TABVLARIVM-workbook-study.md)
-- [ ] Electronic entertainment, game studios and LVDVS generations (suggested L)
+- [x] Electronic entertainment, game studios and LVDVS generations (Phase L)
 
 Documentation only; no office apps, binary format, CI or CANON promotion.
 

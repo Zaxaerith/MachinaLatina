@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase L — HISTORIA LVDORVM ELECTRONICORVM (1972–2026)
+
+[Game history](docs/historia-lvdorum-electronicorum-1972-2026.md), [fictional game catalogue](docs/games/catalogue-1972-2026.md), [console generations](docs/games/console-generations.md) and [preservation study](specifications/LVDVS-preservation-study.md) deepen ARCADIA, five LVDVS generations, original game concepts, engine design and native-port research. DRAFT; no actual games, ROMs, emulator, new ISA, CI or CANON promotion.
+
 ## Phase XLIX — DE ACTIS ET LIBRIS (1975–2026)
 
 [Office history](docs/de-actis-et-libris-1975-2026.md), [office gallery](docs/office-gallery-1981-2026.md), [interchange study](specifications/office-interchange-study.md) and [TABVLARIVM workbook study](specifications/TABVLARIVM-workbook-study.md) explore publishing, editable documents, spreadsheets, slides, fixed pages and AI-assisted office work. DRAFT; no office software, binary formats, CI or CANON promotion.
