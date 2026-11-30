@@ -2,12 +2,21 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.5 — Phase XLVIII: graphical desktop and interaction history
+
+- [x] [Desktop history](historia-tabvlae-1973-2026.md)
+- [x] [Conceptual desktop gallery](tabvla-gallery-1984-2026.md)
+- [x] [Interaction study](../specifications/TABVLA-interaction-study.md)
+- [ ] Office software, electronic documents and digital publishing (suggested XLIX)
+
+Documentation only; no GUI, compositor, font engine, new ABI, CI or CANON promotion.
+
 ## 5.4 — Phase XLVII: command-line and filesystem culture
 
 - [x] [Command-line history](de-imperiis-et-scriniis-1954-2026.md)
 - [x] [Command gallery](command-gallery-1970-2026.md)
 - [x] [Bounded composition study](../specifications/IMPERIVM-shell-study.md)
-- [ ] TABVLA desktop and human-computer interaction (suggested XLVIII)
+- [x] TABVLA desktop and human-computer interaction (Phase XLVIII)
 
 Documentation only; no implementation, on-disk format, new OS ABI, CI or CANON promotion.
 
