@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LI — HISTORIA RETIS SOCIALIS (1995–2026)
+
+[Internet society history](docs/historia-retis-socialis-1995-2026.md), [interface gallery](docs/internet-gallery-1995-2026.md), [QVAESTOR search study](specifications/QVAESTOR-search-study.md) and [CIRCVLI service study](specifications/CIRCVLI-social-service-study.md) propose browsers, search, mail, portals, social communities, media and AI discovery. DRAFT; no deployed services, new wire protocol, CI or CANON promotion.
+
 ## Phase L — HISTORIA LVDORVM ELECTRONICORVM (1972–2026)
 
 [Game history](docs/historia-lvdorum-electronicorum-1972-2026.md), [fictional game catalogue](docs/games/catalogue-1972-2026.md), [console generations](docs/games/console-generations.md) and [preservation study](specifications/LVDVS-preservation-study.md) deepen ARCADIA, five LVDVS generations, original game concepts, engine design and native-port research. DRAFT; no actual games, ROMs, emulator, new ISA, CI or CANON promotion.

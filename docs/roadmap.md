@@ -2,13 +2,23 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.8 — Phase LI: internet society and discovery
+
+- [x] [Internet society history](historia-retis-socialis-1995-2026.md)
+- [x] [Interface gallery](internet-gallery-1995-2026.md)
+- [x] [Exact search paper study](../specifications/QVAESTOR-search-study.md)
+- [x] [Social, mail and media study](../specifications/CIRCVLI-social-service-study.md)
+- [ ] Global computing civilization and non-Latin writing systems (suggested LII)
+
+Documentation only; no new wire opcodes, services, CI or CANON promotion.
+
 ## 5.7 — Phase L: game and electronic entertainment history
 
 - [x] [Game history](historia-lvdorum-electronicorum-1972-2026.md)
 - [x] [Fictional game catalogue](games/catalogue-1972-2026.md)
 - [x] [Five console generation exhibits](games/console-generations.md)
 - [x] [Preservation and native-port study](../specifications/LVDVS-preservation-study.md)
-- [ ] Search engines, portals, communities and social networks (suggested LI)
+- [x] Search engines, portals, communities and social networks (Phase LI)
 
 Documentation only; no game assets, ROMs, emulator, recompiler, CI or CANON promotion.
 
