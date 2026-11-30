@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LII — MACHINAE TOTIVS ORBIS (1954–2026)
+
+[Global computing history](docs/machinae-totius-orbis-1954-2026.md), [regional dossiers](docs/global/regional-computing-dossiers-1954-2026.md) and [COS regional interoperability study](specifications/COS-regional-interoperability-study.md) develop independent local computing traditions, font and encoding costs, multilingual programming and CSM governance. DRAFT; no new character assignments, software, CI or CANON promotion.
+
 ## Phase LI — HISTORIA RETIS SOCIALIS (1995–2026)
 
 [Internet society history](docs/historia-retis-socialis-1995-2026.md), [interface gallery](docs/internet-gallery-1995-2026.md), [QVAESTOR search study](specifications/QVAESTOR-search-study.md) and [CIRCVLI service study](specifications/CIRCVLI-social-service-study.md) propose browsers, search, mail, portals, social communities, media and AI discovery. DRAFT; no deployed services, new wire protocol, CI or CANON promotion.

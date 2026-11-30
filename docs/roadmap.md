@@ -2,13 +2,22 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.9 — Phase LII: global computing and regional writing systems
+
+- [x] [Global history](machinae-totius-orbis-1954-2026.md)
+- [x] [Regional computing dossiers](global/regional-computing-dossiers-1954-2026.md)
+- [x] [Regional interoperability study](../specifications/COS-regional-interoperability-study.md)
+- [ ] Latin/Greek technical lexicon and localized programming vocabulary (suggested LIII)
+
+Documentation only; no new COS assignments, software, CI or CANON promotion.
+
 ## 5.8 — Phase LI: internet society and discovery
 
 - [x] [Internet society history](historia-retis-socialis-1995-2026.md)
 - [x] [Interface gallery](internet-gallery-1995-2026.md)
 - [x] [Exact search paper study](../specifications/QVAESTOR-search-study.md)
 - [x] [Social, mail and media study](../specifications/CIRCVLI-social-service-study.md)
-- [ ] Global computing civilization and non-Latin writing systems (suggested LII)
+- [x] Global computing civilization and non-Latin writing systems (Phase LII)
 
 Documentation only; no new wire opcodes, services, CI or CANON promotion.
 
