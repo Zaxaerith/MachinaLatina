@@ -2,12 +2,21 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 5.10 — Phase LIII: technical lexicon and naming
+
+- [x] [Technical lexicon](lexicon/lexicon-technicum-latino-graecum.md)
+- [x] [Terminology audit](lexicon/terminology-audit.md)
+- [x] [Naming study](../specifications/technical-naming-study.md)
+- [ ] 2026 computing civilization overview and consistency review (suggested LIV)
+
+Documentation only; no syntax renaming, character assignments, implementation, CI or CANON promotion.
+
 ## 5.9 — Phase LII: global computing and regional writing systems
 
 - [x] [Global history](machinae-totius-orbis-1954-2026.md)
 - [x] [Regional computing dossiers](global/regional-computing-dossiers-1954-2026.md)
 - [x] [Regional interoperability study](../specifications/COS-regional-interoperability-study.md)
-- [ ] Latin/Greek technical lexicon and localized programming vocabulary (suggested LIII)
+- [x] Latin/Greek technical lexicon and localized programming vocabulary (Phase LIII)
 
 Documentation only; no new COS assignments, software, CI or CANON promotion.
 
