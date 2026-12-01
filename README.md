@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LVI — MACHINAE MINORES
+
+[Microcomputer history](docs/machinae-minores-study.md), [Minor M8](specifications/Nova-Minor-M8-R1.md), [Media M16](specifications/Nova-Media-M16-R1.md) and [LVDVS I platform adapter](specifications/LVDVS-I-platform-R1.md) propose two distinct small ISAs and a console memory/input/display contract. DRAFT; no existing ISA changes, ROM, implementation, CI or CANON promotion.
+
 ## Phase LV — ARCHITECTVRA MAGNA
 
 [Magna architecture history](docs/architectura-magna-study.md), [M64 protection R1 candidate](specifications/Nova-M64-PROTECT-R1.md) and [scalar procedure ABI](specifications/Nova-M64-ABI-study.md) begin the third technical pass with four-level translation, privileged traps, M32 user compatibility and scalar calls. DRAFT; no base ISA changes, code, CI or CANON promotion.

@@ -2,12 +2,22 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.2 — Phase LVI: microcomputer and console architecture
+
+- [x] [Microcomputer study](machinae-minores-study.md)
+- [x] [Minor M8 candidate](../specifications/Nova-Minor-M8-R1.md)
+- [x] [Media M16 candidate](../specifications/Nova-Media-M16-R1.md)
+- [x] [LVDVS I platform adapter](../specifications/LVDVS-I-platform-R1.md)
+- [ ] Suggested LVII: compiler lowering, module linking and executable objects
+
+Documentation only; no actual game media, CPU implementation, CI or CANON promotion.
+
 ## 6.1 — Phase LV: Magna architecture foundations
 
 - [x] [Architecture tradeoffs](architectura-magna-study.md)
 - [x] [M64 protected execution candidate](../specifications/Nova-M64-PROTECT-R1.md)
 - [x] [Scalar procedure ABI study](../specifications/Nova-M64-ABI-study.md)
-- [ ] Suggested LVI: independent 8/16-bit microcomputer and console architecture
+- [x] Independent 8/16-bit microcomputer and console architecture (Phase LVI)
 
 Documentation only; no CPU/kernel/compiler implementation, CI or CANON promotion.
 
