@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LV — ARCHITECTVRA MAGNA
+
+[Magna architecture history](docs/architectura-magna-study.md), [M64 protection R1 candidate](specifications/Nova-M64-PROTECT-R1.md) and [scalar procedure ABI](specifications/Nova-M64-ABI-study.md) begin the third technical pass with four-level translation, privileged traps, M32 user compatibility and scalar calls. DRAFT; no base ISA changes, code, CI or CANON promotion.
+
 ## Phase LIV — CIVILITAS DIGITALIS MMXXVI
 
 [2026 civilization overview](docs/civilitas-digitalis-2026.md), [three daily lives](docs/civilitas-daily-lives-2026.md) and [consistency review / third-pass proposal](docs/civilitas-consistency-2026.md) close the second topical pass (XLIII–LIV). They distinguish world assumptions, archival code, bounded paper contracts, speculative products and future scenarios. DRAFT synthesis; no new CANON, implementation, CI or release.

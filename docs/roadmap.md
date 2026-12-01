@@ -2,12 +2,21 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.1 — Phase LV: Magna architecture foundations
+
+- [x] [Architecture tradeoffs](architectura-magna-study.md)
+- [x] [M64 protected execution candidate](../specifications/Nova-M64-PROTECT-R1.md)
+- [x] [Scalar procedure ABI study](../specifications/Nova-M64-ABI-study.md)
+- [ ] Suggested LVI: independent 8/16-bit microcomputer and console architecture
+
+Documentation only; no CPU/kernel/compiler implementation, CI or CANON promotion.
+
 ## 5.11 — Phase LIV: 2026 civilization synthesis
 
 - [x] [2026 civilization overview](civilitas-digitalis-2026.md)
 - [x] [Three daily lives](civilitas-daily-lives-2026.md)
 - [x] [Targeted consistency review and third-pass proposal](civilitas-consistency-2026.md)
-- [ ] Suggested LV: Magna M64 privilege and ABI foundations
+- [x] Magna M64 privilege and ABI foundations (Phase LV)
 
 Second topical pass complete; technical specifications remain incomplete. Documentation only; no implementation, CI, release or CANON promotion.
 
