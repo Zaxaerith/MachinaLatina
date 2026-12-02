@@ -2,13 +2,23 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.3 — Phase LVII: compiler and executable foundations
+
+- [x] [Compiler history](linguae-et-compilatores-study.md)
+- [x] [FI-S1 typed lowering](../specifications/FI-S1-lowering-study.md)
+- [x] [O1 static linking](../specifications/OBIECTVM-O1-link-study.md)
+- [x] [X1 bare image envelope](../specifications/EXSEQVIBILE-X1-study.md)
+- [ ] Suggested LVIII: secure networking, authority resolution and authenticated mutation
+
+Documentation only; no compiler, linker, binary artifact, CI or CANON promotion.
+
 ## 6.2 — Phase LVI: microcomputer and console architecture
 
 - [x] [Microcomputer study](machinae-minores-study.md)
 - [x] [Minor M8 candidate](../specifications/Nova-Minor-M8-R1.md)
 - [x] [Media M16 candidate](../specifications/Nova-Media-M16-R1.md)
 - [x] [LVDVS I platform adapter](../specifications/LVDVS-I-platform-R1.md)
-- [ ] Suggested LVII: compiler lowering, module linking and executable objects
+- [x] Compiler lowering, module linking and executable objects (Phase LVII)
 
 Documentation only; no actual game media, CPU implementation, CI or CANON promotion.
 

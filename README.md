@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LVII — LINGVAE ET COMPILATORES
+
+[Compiler history](docs/linguae-et-compilatores-study.md), [FI-S1 lowering](specifications/FI-S1-lowering-study.md), [O1 static linking](specifications/OBIECTVM-O1-link-study.md) and [X1 bare image](specifications/EXSEQVIBILE-X1-study.md) explore typed checked arithmetic, symbol relocation and a bounded executable envelope. DRAFT; no compiler, linker, actual executable, CI or CANON promotion.
+
 ## Phase LVI — MACHINAE MINORES
 
 [Microcomputer history](docs/machinae-minores-study.md), [Minor M8](specifications/Nova-Minor-M8-R1.md), [Media M16](specifications/Nova-Media-M16-R1.md) and [LVDVS I platform adapter](specifications/LVDVS-I-platform-R1.md) propose two distinct small ISAs and a console memory/input/display contract. DRAFT; no existing ISA changes, ROM, implementation, CI or CANON promotion.
