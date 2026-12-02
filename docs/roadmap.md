@@ -2,13 +2,24 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.5 — Phase LIX: graphics, sound and devices
+
+- [x] [Device history](imagines-et-instrumenta-study.md)
+- [x] [Q1 device submission](../specifications/INSTRVMENTA-Q1-device-study.md)
+- [x] [SONVS P1 console audio](../specifications/SONVS-P1-LVDVS-study.md)
+- [x] [TACTVS I1 input](../specifications/TACTVS-I1-input-study.md)
+- [x] [Programmable pipeline direction](../specifications/FIGVRA-programmable-pipeline-study.md)
+- [ ] Suggested LX: product almanac and independent architecture competition
+
+Documentation only; no device implementation, CI or CANON promotion.
+
 ## 6.4 — Phase LVIII: trusted networking and publication
 
 - [x] [Network history](rete-fidele-study.md)
 - [x] [NOMEN directory study](../specifications/NOMEN-D1-directory-study.md)
 - [x] [FIDES session boundary](../specifications/FIDES-S1-session-study.md)
 - [x] [SCRIPTOR conditional publication](../specifications/SCRIPTOR-W1-publication-study.md)
-- [ ] Suggested LIX: graphics surfaces, device synchronization and bounded audio/input
+- [x] Graphics surfaces, device synchronization and bounded audio/input (Phase LIX)
 
 Documentation only; no cryptographic implementation, network service, CI or CANON promotion.
 

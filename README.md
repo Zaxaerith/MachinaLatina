@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LIX — IMAGINES ET INSTRVMENTA
+
+[Device history](docs/imagines-et-instrumenta-study.md), [Q1 device submission](specifications/INSTRVMENTA-Q1-device-study.md), [SONVS P1](specifications/SONVS-P1-LVDVS-study.md), [TACTVS I1](specifications/TACTVS-I1-input-study.md) and [programmable pipeline](specifications/FIGVRA-programmable-pipeline-study.md) propose staged device execution, completion, optional console pulse audio and mediated input. DRAFT; no GPU, sound chip, shader compiler, CI or CANON promotion.
+
 ## Phase LVIII — RETE FIDELE
 
 [Trusted network history](docs/rete-fidele-study.md), [NOMEN directory](specifications/NOMEN-D1-directory-study.md), [FIDES session boundary](specifications/FIDES-S1-session-study.md) and [SCRIPTOR conditional publication](specifications/SCRIPTOR-W1-publication-study.md) propose authority resolution, authenticated session requirements and durable revision append. DRAFT; no cryptographic suite, server, deployed protocol, CI or CANON promotion.
