@@ -2,13 +2,23 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.4 — Phase LVIII: trusted networking and publication
+
+- [x] [Network history](rete-fidele-study.md)
+- [x] [NOMEN directory study](../specifications/NOMEN-D1-directory-study.md)
+- [x] [FIDES session boundary](../specifications/FIDES-S1-session-study.md)
+- [x] [SCRIPTOR conditional publication](../specifications/SCRIPTOR-W1-publication-study.md)
+- [ ] Suggested LIX: graphics surfaces, device synchronization and bounded audio/input
+
+Documentation only; no cryptographic implementation, network service, CI or CANON promotion.
+
 ## 6.3 — Phase LVII: compiler and executable foundations
 
 - [x] [Compiler history](linguae-et-compilatores-study.md)
 - [x] [FI-S1 typed lowering](../specifications/FI-S1-lowering-study.md)
 - [x] [O1 static linking](../specifications/OBIECTVM-O1-link-study.md)
 - [x] [X1 bare image envelope](../specifications/EXSEQVIBILE-X1-study.md)
-- [ ] Suggested LVIII: secure networking, authority resolution and authenticated mutation
+- [x] Secure networking, authority resolution and authenticated mutation (Phase LVIII)
 
 Documentation only; no compiler, linker, binary artifact, CI or CANON promotion.
 
