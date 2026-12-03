@@ -2,6 +2,16 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.6 — Phase LX: almanac and architecture competition
+
+- [x] [Product almanac](industry/annales-machinarum-1954-2026.md)
+- [x] [Independent architecture competition](industry/independent-architecture-competition.md)
+- [x] [ELAPHROS E32 candidate](../specifications/ELAPHROS-E32-R1.md)
+- [x] [Next studies](third-pass-next-studies.md)
+- [ ] Suggested LXI: persistent storage and filesystem foundations
+
+Documentation only; no actual product, CPU implementation, CI or CANON promotion.
+
 ## 6.5 — Phase LIX: graphics, sound and devices
 
 - [x] [Device history](imagines-et-instrumenta-study.md)
@@ -9,7 +19,7 @@
 - [x] [SONVS P1 console audio](../specifications/SONVS-P1-LVDVS-study.md)
 - [x] [TACTVS I1 input](../specifications/TACTVS-I1-input-study.md)
 - [x] [Programmable pipeline direction](../specifications/FIGVRA-programmable-pipeline-study.md)
-- [ ] Suggested LX: product almanac and independent architecture competition
+- [x] Product almanac and independent architecture competition (Phase LX)
 
 Documentation only; no device implementation, CI or CANON promotion.
 

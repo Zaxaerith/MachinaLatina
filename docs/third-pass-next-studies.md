@@ -1,0 +1,4 @@
+# Third technical pass — midpoint and next studies
+> Phase LX · DRAFT. No implementation or CANON promotion. LV–LX completed as bounded paper studies; not complete technical stacks.
+Next LXI — MEMORIA ET ARCHIVA: persistent block devices, filesystem layout, crash recovery and file identity. Keep ORDO-N byte file APIs, STEMMA immutable objects and NODVS documents distinct; propose a small storage fixture, not an entire production filesystem.
+Suggested later: LXII native protected executables and process ABI; LXIII multicore atomics and memory consistency; LXIV independent ELAPHROS protection and toolchain; LXV scientific CAD/GIS and precision; LXVI graphics/audio timing and preservation; subsequent 2050+ conditional history. Order provisional. Continue documentation first; no CI, no generated binaries, no invented performance metrics.

@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LX — ANNALES MACHINARVM
+
+[Product almanac](docs/industry/annales-machinarum-1954-2026.md), [independent architecture competition](docs/industry/independent-architecture-competition.md), [ELAPHROS E32](specifications/ELAPHROS-E32-R1.md) and [next studies](docs/third-pass-next-studies.md) introduce an independent Greek-inspired 32-bit ISA candidate and rival product directions. DRAFT; no new CANON, CPU implementation, binary, benchmark or CI.
+
 ## Phase LIX — IMAGINES ET INSTRVMENTA
 
 [Device history](docs/imagines-et-instrumenta-study.md), [Q1 device submission](specifications/INSTRVMENTA-Q1-device-study.md), [SONVS P1](specifications/SONVS-P1-LVDVS-study.md), [TACTVS I1](specifications/TACTVS-I1-input-study.md) and [programmable pipeline](specifications/FIGVRA-programmable-pipeline-study.md) propose staged device execution, completion, optional console pulse audio and mediated input. DRAFT; no GPU, sound chip, shader compiler, CI or CANON promotion.
