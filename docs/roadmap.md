@@ -2,13 +2,23 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.7 — Phase LXI: persistent storage and filesystems
+
+- [x] [Storage history](memoria-et-archiva-study.md)
+- [x] [DISCVS B1 block boundary](../specifications/DISCVS-B1-block-study.md)
+- [x] [ARCHIVVM A1 volume](../specifications/ARCHIVVM-A1-volume-study.md)
+- [x] [Root publication and recovery](../specifications/ARCHIVVM-A1-recovery-study.md)
+- [ ] Suggested LXII: protected executables, process loading and M64 OS ABI
+
+Documentation only; no filesystem code, disk image, CI or CANON promotion.
+
 ## 6.6 — Phase LX: almanac and architecture competition
 
 - [x] [Product almanac](industry/annales-machinarum-1954-2026.md)
 - [x] [Independent architecture competition](industry/independent-architecture-competition.md)
 - [x] [ELAPHROS E32 candidate](../specifications/ELAPHROS-E32-R1.md)
 - [x] [Next studies](third-pass-next-studies.md)
-- [ ] Suggested LXI: persistent storage and filesystem foundations
+- [x] Persistent storage and filesystem foundations (Phase LXI)
 
 Documentation only; no actual product, CPU implementation, CI or CANON promotion.
 

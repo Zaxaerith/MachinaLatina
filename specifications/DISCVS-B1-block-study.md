@@ -1,0 +1,8 @@
+# DISCVS B1 — Persistent block device boundary
+> Phase LXI · DRAFT / NOT CANON · 2026-12-05. A deliberately bounded paper fixture, not a disk driver, physical-sector format, SSD controller, partition table or measured durability guarantee.
+
+Exactly 64 logical blocks of 512 octets (32768 octets total). Address by unsigned block number 0..63, no byte-offset writes; reads/writes of a complete block only, exclusive trusted filesystem access. A volume is the entire fixture; future partition descriptors would map a validated nonoverlapping range to local block numbers, not grant authority. Physical sector size, alignment, bad blocks, wear leveling, DMA and controller caching remain outside B1.
+
+READ returns an exact block or explicit I/O error. WRITE of a block replaces its volatile visible contents. FLUSH makes all preceding successful writes durable before it returns success. Model requires atomic full-block persistence (after crash each in-flight block is wholly old or wholly new), ordered flush barriers, no spontaneous corruption or lost previously durable writes, and no concurrent writers. Writes before a completed flush may persist in any order; no later phase issued before its prerequisite flush succeeds. Crash discards volatile state. Any ambiguous error during mutation forces unmount and recovery; no assertion of definitive failure after publication may have persisted. If hardware cannot establish these properties, the profile is unsupported; real drives do not automatically guarantee B1. No checksum, encryption, authenticated storage, redundancy, repair, or failure-atomic multi-block writes by the device.
+
+See [ARCHIVVM A1](ARCHIVVM-A1-volume-study.md) and [recovery](ARCHIVVM-A1-recovery-study.md).
