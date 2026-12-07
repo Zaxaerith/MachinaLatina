@@ -2,13 +2,23 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.8 — Phase LXII: native processes and protected executables
+
+- [x] [Process integration](processus-et-exseqvibilia-study.md)
+- [x] [X2 protected image](../specifications/EXSEQVIBILE-X2-study.md)
+- [x] [ORDO-N II/P1](../specifications/ORDO-N-II-P1-study.md)
+- [x] [LECTIO disk-to-process fixture](../specifications/LECTIO-process-fixture.md)
+- [ ] Suggested LXIII: multicore, atomics and memory ordering
+
+Documentation only; no kernel, actual executable, disk image, CI or CANON promotion.
+
 ## 6.7 — Phase LXI: persistent storage and filesystems
 
 - [x] [Storage history](memoria-et-archiva-study.md)
 - [x] [DISCVS B1 block boundary](../specifications/DISCVS-B1-block-study.md)
 - [x] [ARCHIVVM A1 volume](../specifications/ARCHIVVM-A1-volume-study.md)
 - [x] [Root publication and recovery](../specifications/ARCHIVVM-A1-recovery-study.md)
-- [ ] Suggested LXII: protected executables, process loading and M64 OS ABI
+- [x] Protected executables, process loading and M64 OS ABI (Phase LXII)
 
 Documentation only; no filesystem code, disk image, CI or CANON promotion.
 

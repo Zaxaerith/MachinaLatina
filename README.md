@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXII — PROCESSVS ET EXSEQVIBILIA
+
+[Native process study](docs/processus-et-exseqvibilia-study.md), [X2 protected image](specifications/EXSEQVIBILE-X2-study.md), [ORDO-N II/P1](specifications/ORDO-N-II-P1-study.md) and [LECTIO integrated fixture](specifications/LECTIO-process-fixture.md) connect persistent byte files, protected mappings, native execution and syscall exit. DRAFT; no kernel, binary, disk image, CI or CANON promotion.
+
 ## Phase LXI — MEMORIA ET ARCHIVA
 
 [Storage history](docs/memoria-et-archiva-study.md), [DISCVS B1](specifications/DISCVS-B1-block-study.md), [ARCHIVVM A1 volume](specifications/ARCHIVVM-A1-volume-study.md) and [root publication/recovery](specifications/ARCHIVVM-A1-recovery-study.md) define a bounded block fixture, explicit disk metadata and copy-on-write crash model. DRAFT; no filesystem implementation, disk image, CI or CANON promotion.

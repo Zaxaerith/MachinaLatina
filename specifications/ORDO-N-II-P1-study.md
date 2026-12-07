@@ -1,0 +1,18 @@
+# ORDO-N II/P1 — Protected 64-bit process and syscall study
+> Phase LXII · DRAFT / NOT CANON. Candidate early Magna OS, not implemented kernel or change to ORDO-N I/R1. Single core, no threads, shared user frames, interrupts within kernel, async I/O, demand paging or user spawn API.
+
+Trusted launcher creates process from authorized X2 file with private root, saved PC and full GPR bank, mode, PID nonzero u32 never reused in boot, immutable admin-supplied file rights and empty local handle table. READY FIFO, RUNNING, EXITED. Max 8 live processes, resource admission external; exit record retained in bounded boot fixture, refuse launch if no record capacity. Kernel runs physical, handles synchronous calls serially. Timer or CEDE saves EPC and all GPRs (CEDE first sets success result), enqueues process at tail; restore mode before registers (MODVS M32 truncates), RADIX and RETV saved PC. If return target invalid terminate process with diagnostic instead of provoking supervisor fault. CAUSE 3/4/5 terminates offending process, retains distinct fault record and releases frames/handles; no automatic page fault repair. EXIT records code and never returns. Idle platform outside profile. Kernel memory and saved state never accessible to user.
+
+Syscall ABI: SVCA 80000000, R0 service, R1..R4 arguments, R0 status/R1 result, R2..R15 preserved, resume EPC unchanged. Full u64 args in M64; addresses high16 zero and checked full span, no truncation to validate. Numeric limits checked before conversion. Inherit I/R1 path grammar, exact CVL bytes, mode1/2, open policy, cursor semantics, 4096-byte transfer bound, 16 MiB abstract file limit and statuses 0..7. Handles nonzero u32, not reused in process lifetime, exhaustion LIMIT. Exit code u32 only; invalid EXIT argument returns status1, does not exit.
+| Hex service | Name | R1,R2,R3 | Result |
+|---|---|---|---|
+|01|APERIRE|path VA, length, mode|handle|
+|02|LEGERE|handle, destination VA, count|bytes read|
+|03|SCRIPTVRA|handle, source VA, count|bytes written|
+|04|QVAERE|handle, absolute offset|offset|
+|05|CLAVDERE|handle|0|
+|06|CEDE|none|0|
+|07|EXIT|code|no return on valid code|
+Unused args ignored. Kernel validates requested whole buffer even at EOF, checks handle rights and translation; zero count ignores pointer after rights validation. Read gathers bytes privately before copying; no partial destination on definite failure; cursor only advances on success. Kernel uses physical mappings only after validating user rights; no user pointer trusted as PA. A1 backend imposes 16 KiB and contiguous allocation limits; successful write only after final flush. New status decimal8 INCERTVM means commit outcome unknown: invalidate all handles on affected volume across processes, take volume offline, preserve user buffer, no claim of unchanged file or cursor. Return R1=0 if safe to resume; reopen only after trusted recovery/remount, no auto replay. Definite precommit errors use existing status7 if unchanged state proven; all offline access denied as I/O failure. Other I/R1 failure rules remain. No on-disk ACL, no create/delete/rename, console output, pipes or remote file. Reading own authorized data is not permission to read all files.
+
+Optional M32 coexistence is separate legacy-read adapter L32: only trusted prevalidated M32 images with exact legacy service ABI and verified four-level mappings, no X2 or old kernel boot. Same scheduler saves width, zero-extends 32-bit user registers, separate root. Services 01 mode1,02,04,05,06,07 as I/R1, mode2 and service03 denied (status4, after basic argument validation); no INCERTVM write path. Not full compatibility or defined M32 disk image format; no ABI-S1 assumption. Other calls return bad call. No actual execution.
