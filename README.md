@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXIII — PLVRALITAS PROCESSORVM
+
+[Multicore history](docs/plvralitas-processorvm-study.md), [SC-R1](specifications/Nova-M64-SC-R1-study.md), [ATOM-R1](specifications/Nova-M64-ATOM-R1-study.md), [GEMINA vectors](specifications/GEMINA-concurrency-fixtures.md) and [P2 concurrency direction](specifications/ORDO-N-P2-concurrency-study.md) propose a dual-core sequentially consistent profile, atomic RMW and bounded interleaving studies. DRAFT; no SMP kernel, CPU implementation, CI or CANON promotion.
+
 ## Phase LXII — PROCESSVS ET EXSEQVIBILIA
 
 [Native process study](docs/processus-et-exseqvibilia-study.md), [X2 protected image](specifications/EXSEQVIBILE-X2-study.md), [ORDO-N II/P1](specifications/ORDO-N-II-P1-study.md) and [LECTIO integrated fixture](specifications/LECTIO-process-fixture.md) connect persistent byte files, protected mappings, native execution and syscall exit. DRAFT; no kernel, binary, disk image, CI or CANON promotion.

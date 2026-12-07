@@ -2,13 +2,24 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.9 — Phase LXIII: multicore and memory ordering
+
+- [x] [Multicore history](plvralitas-processorvm-study.md)
+- [x] [SC-R1 dual-core profile](../specifications/Nova-M64-SC-R1-study.md)
+- [x] [ATOM-R1](../specifications/Nova-M64-ATOM-R1-study.md)
+- [x] [GEMINA concurrency vectors](../specifications/GEMINA-concurrency-fixtures.md)
+- [x] [P2 concurrency direction](../specifications/ORDO-N-P2-concurrency-study.md)
+- [ ] Suggested LXIV: ELAPHROS protection, ABI and toolchain
+
+Documentation only; no CPU or SMP kernel implementation, CI or CANON promotion.
+
 ## 6.8 — Phase LXII: native processes and protected executables
 
 - [x] [Process integration](processus-et-exseqvibilia-study.md)
 - [x] [X2 protected image](../specifications/EXSEQVIBILE-X2-study.md)
 - [x] [ORDO-N II/P1](../specifications/ORDO-N-II-P1-study.md)
 - [x] [LECTIO disk-to-process fixture](../specifications/LECTIO-process-fixture.md)
-- [ ] Suggested LXIII: multicore, atomics and memory ordering
+- [x] Multicore, atomics and memory ordering (Phase LXIII)
 
 Documentation only; no kernel, actual executable, disk image, CI or CANON promotion.
 
