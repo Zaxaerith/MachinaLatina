@@ -2,6 +2,17 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 7.3 — Phase LXIX: mature language and runtime contracts
+
+- [x] [Mature language traditions](lingvae-matvrae-study.md)
+- [x] [MODVLA O1](../specifications/MODVLA-O1-ownership-study.md)
+- [x] [FI-S2](../specifications/FI-S2-typed-lowering-study.md)
+- [x] [LOGIKE L1](../specifications/LOGIKE-L1-study.md)
+- [x] [VITA R1](../specifications/VITA-R1-runtime-study.md)
+- [ ] Suggested LXX: cross-architecture OS interoperability
+
+Documentation only; no compiler, runtime, CI or CANON promotion.
+
 ## 7.2 — Phase LXVIII: independent ELAPHROS E64
 
 - [x] [Architecture history](elaphros-e64-study.md)
@@ -9,7 +20,7 @@
 - [x] [P2 protection](../specifications/ELAPHROS-E64-PROTECT-P2-study.md)
 - [x] [A1 atomics](../specifications/ELAPHROS-E64-ATOM-A1-study.md)
 - [x] [G2/Y2/K2](../specifications/ELAPHROS-E64-ABI-G2-Y2-study.md)
-- [ ] Suggested LXIX: mature language and runtime contracts
+- [x] Mature language and runtime contracts (Phase LXIX)
 
 Documentation only; no CPU, OS, executable, CI or CANON promotion.
 

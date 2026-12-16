@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXIX — LINGVAE MATVRAE
+
+[Mature languages](docs/lingvae-matvrae-study.md), [O1 ownership](specifications/MODVLA-O1-ownership-study.md), [FI-S2](specifications/FI-S2-typed-lowering-study.md), [LOGIKE](specifications/LOGIKE-L1-study.md) and [VITA runtime](specifications/VITA-R1-runtime-study.md) propose bounded language and resource contracts. DRAFT; no compiler, runtime, CI or CANON promotion.
+
 ## Phase LXVIII — ELAPHROS E64
 
 [Architecture history](docs/elaphros-e64-study.md), [E64 R1](specifications/ELAPHROS-E64-R1-study.md), [P2 protection](specifications/ELAPHROS-E64-PROTECT-P2-study.md), [A1 atomics](specifications/ELAPHROS-E64-ATOM-A1-study.md) and [G2/Y2/K2](specifications/ELAPHROS-E64-ABI-G2-Y2-study.md) propose independent 64-bit execution and a bounded native image fixture. DRAFT; no CPU, OS, binary, CI or CANON promotion.
