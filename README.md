@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXVII — STATVS MACHINARVM
+
+[2026 baseline](docs/statvs-machinarvm-2026.md), [market scenarios](docs/industry/forum-machinarum-2026-study.md), [conditional futures](docs/fvtvrvm-machinarvm-2050-study.md) and [fourth pass plan](docs/fourth-pass-next-studies.md) review the third-pass research and retain the earlier future chronology. DRAFT; no new CANON, implementation or CI.
+
 ## Phase LXVI — CONSERVATIO LVDORVM
 
 [Preservation history](docs/conservatio-lvdorvm-study.md), [TEMPVS T1](specifications/LVDVS-I-TEMPVS-T1-study.md), [RECOMPILATOR R1](specifications/RECOMPILATOR-R1-study.md), [M8-to-M64 fixture](specifications/LVDVS-M8-M64-recomp-fixture.md) and [replay evidence](specifications/CONSERVATIO-replay-study.md) close the third paper research pass. DRAFT; no emulator, recompiler, executable, CI or CANON promotion.

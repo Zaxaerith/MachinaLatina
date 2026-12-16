@@ -2,6 +2,16 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 7.1 — Phase LXVII: 2026 baseline and conditional futures
+
+- [x] [2026 baseline](statvs-machinarvm-2026.md)
+- [x] [Illustrative market](industry/forum-machinarum-2026-study.md)
+- [x] [Conditional futures](fvtvrvm-machinarvm-2050-study.md)
+- [x] [Fourth pass plan](fourth-pass-next-studies.md)
+- [ ] Suggested LXVIII: independent ELAPHROS E64 architecture
+
+Documentation only; no CI, new implementation or CANON promotion.
+
 ## 6.12 — Phase LXVI: game timing and static recompilation
 
 - [x] [Preservation history](conservatio-lvdorvm-study.md)
@@ -9,7 +19,7 @@
 - [x] [RECOMPILATOR R1](../specifications/RECOMPILATOR-R1-study.md)
 - [x] [M8-to-M64 paper fixture](../specifications/LVDVS-M8-M64-recomp-fixture.md)
 - [x] [Replay evidence](../specifications/CONSERVATIO-replay-study.md)
-- [ ] Suggested LXVII: 2026 baseline and conditional future history
+- [x] 2026 baseline and conditional future history (Phase LXVII)
 
 Third pass LV–LXVI documented, no implementation or CI or CANON promotion.
 
