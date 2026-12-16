@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXV — GEOGRAPHIA ET GEOMETRIA
+
+[Spatial history](docs/geographia-et-geometria-study.md), [TOPOS](specifications/TOPOS-T1-geometry-study.md), [GEODAESIA](specifications/GEODAESIA-C1-crs-study.md), [SPATIVM](specifications/SPATIVM-V1-vector-study.md), [DEM](specifications/TERRAE-MODELLVM-R1-raster-study.md) and [CAD](specifications/GEOMETRIA-D1-drawing-study.md) propose bounded geometry, vector/raster exchange and scientific precision boundaries. DRAFT; no GIS/CAD implementation, data artifact, CI or CANON promotion.
+
 ## Phase LXIV — ARCHITEKTONIKE
 
 [Greek computing tradition](docs/architektonike-elaphros-study.md), [Greek assembly G1](specifications/ELAPHROS-G1-assembly-study.md), [E32 protection](specifications/ELAPHROS-E32-PROTECT-P1.md), [E32 ABI and lowering](specifications/ELAPHROS-E32-ABI-G1-study.md) and [EIKON Y1](specifications/EIKON-Y1-study.md) propose independent native tooling and a protected execution fixture. DRAFT; no CPU, assembler, OS, binary, CI or CANON promotion.
