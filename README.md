@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXVIII — ELAPHROS E64
+
+[Architecture history](docs/elaphros-e64-study.md), [E64 R1](specifications/ELAPHROS-E64-R1-study.md), [P2 protection](specifications/ELAPHROS-E64-PROTECT-P2-study.md), [A1 atomics](specifications/ELAPHROS-E64-ATOM-A1-study.md) and [G2/Y2/K2](specifications/ELAPHROS-E64-ABI-G2-Y2-study.md) propose independent 64-bit execution and a bounded native image fixture. DRAFT; no CPU, OS, binary, CI or CANON promotion.
+
 ## Phase LXVII — STATVS MACHINARVM
 
 [2026 baseline](docs/statvs-machinarvm-2026.md), [market scenarios](docs/industry/forum-machinarum-2026-study.md), [conditional futures](docs/fvtvrvm-machinarvm-2050-study.md) and [fourth pass plan](docs/fourth-pass-next-studies.md) review the third-pass research and retain the earlier future chronology. DRAFT; no new CANON, implementation or CI.

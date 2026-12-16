@@ -2,13 +2,24 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 7.2 — Phase LXVIII: independent ELAPHROS E64
+
+- [x] [Architecture history](elaphros-e64-study.md)
+- [x] [E64 R1](../specifications/ELAPHROS-E64-R1-study.md)
+- [x] [P2 protection](../specifications/ELAPHROS-E64-PROTECT-P2-study.md)
+- [x] [A1 atomics](../specifications/ELAPHROS-E64-ATOM-A1-study.md)
+- [x] [G2/Y2/K2](../specifications/ELAPHROS-E64-ABI-G2-Y2-study.md)
+- [ ] Suggested LXIX: mature language and runtime contracts
+
+Documentation only; no CPU, OS, executable, CI or CANON promotion.
+
 ## 7.1 — Phase LXVII: 2026 baseline and conditional futures
 
 - [x] [2026 baseline](statvs-machinarvm-2026.md)
 - [x] [Illustrative market](industry/forum-machinarum-2026-study.md)
 - [x] [Conditional futures](fvtvrvm-machinarvm-2050-study.md)
 - [x] [Fourth pass plan](fourth-pass-next-studies.md)
-- [ ] Suggested LXVIII: independent ELAPHROS E64 architecture
+- [x] Independent ELAPHROS E64 architecture (Phase LXVIII)
 
 Documentation only; no CI, new implementation or CANON promotion.
 

@@ -1,0 +1,10 @@
+# ELAPHROS E64 — ΑΤΟΜΙΚΑ A1 / SC-E1
+> Phase LXVIII · DRAFT / NOT CANON. Optional two-core bare E64 experiment, not protected SMP or actual cache protocol.
+Compare SC with relaxed/acquire-release: choose SC for small first contract and defer relaxed order until compiler and device semantics available. Exactly two cores, private registers/PC/halt/fault, shared initialized physical RAM, immutable code; no DMA, MMIO, concurrent external writer. Each successfully completed instruction is one total-order event consistent with each core's program order, including aligned multi-byte loads/stores and atomic operations. Reads see latest preceding writes per byte, no tearing within instruction, no fairness or timing. Failed instructions have no normal effects. FIN stops only issuing core. No new core startup opcode; externally provisioned.
+|OP hex|Mnemonic|Fields|Semantics|
+|---|---|---|---|
+|1E|CAS64|D,A,B|expected old R[D], address old R[A], desired old R[B]; compare memory u64, store desired iff equal, return old in R[D]|
+|1F|ADDA64|D,A,B|return old LE64 in R[D], store old+old R[B] mod2^64|
+|20|FENCE|none|order point, no memory or register mutation|
+RRR low11 zero; A is exact byte address, no displacement field, aligned8; full read AND write access even failed compare; all operands sampled before mutation. Fault before any effects; no spurious CAS failure; no success flag, R0 discards return as usual. FENCE redundant under SC; not device completion or persistence. These opcodes invalid outside A1. No protected concurrent service or live page maps; later protected SMP needs separate definition. No cache-line size required.
+Example CAS64 R3,R2,R1 = 78620800, ADDA64 R3,R2,R1 = 7C620800, FENCE=80000000. Both cores with R2=2000, R1=1, initial LE64 zero: atomic adds return 0/1 or1/0, final2; CAS expected0 desired1 without release exactly one returns0. Store-buffering x=y=0; core0 store x=1 then read y, core1 store y=1 then read x: SC forbids both reads zero. This matches Nova SC observable contract, not binary compatibility. No execution.
