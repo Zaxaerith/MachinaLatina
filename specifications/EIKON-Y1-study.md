@@ -11,7 +11,7 @@ Paper program, initial R1=R2=0: main calls leaf sum(7,5), then exits with status
 |1004|04400005|05 00 40 04|NVM R2,5|
 |1008|3BE00002|02 00 E0 3B|CALL R31,2|
 |100C|05000001|01 00 00 05|NVM R8,1|
-|1010|40000000|00 00 00 40|KLESIS (service trap)|
+|1010|40000000|00 00 00 40|EKKLESIS (service trap)|
 |1014|0C211000|00 10 21 0C|ADD R1,R1,R2|
 |1018|3C1F0000|00 00 1F 3C|RET R31|
 CALL at1008 ->1014, link100C. RET at1018 ->100C. EKKLESIS at1010 -> supervisor PC100, EPC1014, R8=1 R1=12; trusted service records exit12 and does not return. TEXT28 bytes, offset80; DATA file4 bytes 78 56 34 12 at offset108 VA2000, mem16, initial logical 12345678; remaining zero. Total112 bytes; header entry1000. Use P1 physical mapping fixture, private stack, no actual machine run. X2 cannot load Y1; FASCICVLVS must match E32/P1/G1/K1/Y1 explicitly. No claim that either format is production-ready.
