@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXVI — CONSERVATIO LVDORVM
+
+[Preservation history](docs/conservatio-lvdorvm-study.md), [TEMPVS T1](specifications/LVDVS-I-TEMPVS-T1-study.md), [RECOMPILATOR R1](specifications/RECOMPILATOR-R1-study.md), [M8-to-M64 fixture](specifications/LVDVS-M8-M64-recomp-fixture.md) and [replay evidence](specifications/CONSERVATIO-replay-study.md) close the third paper research pass. DRAFT; no emulator, recompiler, executable, CI or CANON promotion.
+
 ## Phase LXV — GEOGRAPHIA ET GEOMETRIA
 
 [Spatial history](docs/geographia-et-geometria-study.md), [TOPOS](specifications/TOPOS-T1-geometry-study.md), [GEODAESIA](specifications/GEODAESIA-C1-crs-study.md), [SPATIVM](specifications/SPATIVM-V1-vector-study.md), [DEM](specifications/TERRAE-MODELLVM-R1-raster-study.md) and [CAD](specifications/GEOMETRIA-D1-drawing-study.md) propose bounded geometry, vector/raster exchange and scientific precision boundaries. DRAFT; no GIS/CAD implementation, data artifact, CI or CANON promotion.

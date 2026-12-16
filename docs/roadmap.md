@@ -2,6 +2,17 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.12 — Phase LXVI: game timing and static recompilation
+
+- [x] [Preservation history](conservatio-lvdorvm-study.md)
+- [x] [TEMPVS T1 timing](../specifications/LVDVS-I-TEMPVS-T1-study.md)
+- [x] [RECOMPILATOR R1](../specifications/RECOMPILATOR-R1-study.md)
+- [x] [M8-to-M64 paper fixture](../specifications/LVDVS-M8-M64-recomp-fixture.md)
+- [x] [Replay evidence](../specifications/CONSERVATIO-replay-study.md)
+- [ ] Suggested LXVII: 2026 baseline and conditional future history
+
+Third pass LV–LXVI documented, no implementation or CI or CANON promotion.
+
 ## 6.11 — Phase LXV: GIS, CAD and scientific computing
 
 - [x] [Spatial history](geographia-et-geometria-study.md)
@@ -10,7 +21,7 @@
 - [x] [SPATIVM vector exchange](../specifications/SPATIVM-V1-vector-study.md)
 - [x] [DEM raster exchange](../specifications/TERRAE-MODELLVM-R1-raster-study.md)
 - [x] [GEOMETRIA drawing](../specifications/GEOMETRIA-D1-drawing-study.md)
-- [ ] Suggested LXVI: game console timing and static recompilation
+- [x] Game console timing and static recompilation (Phase LXVI)
 
 Documentation only; no GIS/CAD software, data artifact, CI or CANON promotion.
 
