@@ -18,6 +18,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXIV — ARCHITEKTONIKE
+
+[Greek computing tradition](docs/architektonike-elaphros-study.md), [Greek assembly G1](specifications/ELAPHROS-G1-assembly-study.md), [E32 protection](specifications/ELAPHROS-E32-PROTECT-P1.md), [E32 ABI and lowering](specifications/ELAPHROS-E32-ABI-G1-study.md) and [EIKON Y1](specifications/EIKON-Y1-study.md) propose independent native tooling and a protected execution fixture. DRAFT; no CPU, assembler, OS, binary, CI or CANON promotion.
+
 ## Phase LXIII — PLVRALITAS PROCESSORVM
 
 [Multicore history](docs/plvralitas-processorvm-study.md), [SC-R1](specifications/Nova-M64-SC-R1-study.md), [ATOM-R1](specifications/Nova-M64-ATOM-R1-study.md), [GEMINA vectors](specifications/GEMINA-concurrency-fixtures.md) and [P2 concurrency direction](specifications/ORDO-N-P2-concurrency-study.md) propose a dual-core sequentially consistent profile, atomic RMW and bounded interleaving studies. DRAFT; no SMP kernel, CPU implementation, CI or CANON promotion.

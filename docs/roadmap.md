@@ -2,6 +2,17 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 6.10 — Phase LXIV: independent ELAPHROS toolchain
+
+- [x] [Greek computing tradition](architektonike-elaphros-study.md)
+- [x] [Greek assembly G1](../specifications/ELAPHROS-G1-assembly-study.md)
+- [x] [E32 protection P1](../specifications/ELAPHROS-E32-PROTECT-P1.md)
+- [x] [E32 ABI and FI lowering](../specifications/ELAPHROS-E32-ABI-G1-study.md)
+- [x] [EIKON Y1 and KOSMOS fixture](../specifications/EIKON-Y1-study.md)
+- [ ] Suggested LXV: GIS, CAD and scientific computing
+
+Documentation only; no CPU, assembler, OS, executable, CI or CANON promotion.
+
 ## 6.9 — Phase LXIII: multicore and memory ordering
 
 - [x] [Multicore history](plvralitas-processorvm-study.md)
@@ -9,7 +20,7 @@
 - [x] [ATOM-R1](../specifications/Nova-M64-ATOM-R1-study.md)
 - [x] [GEMINA concurrency vectors](../specifications/GEMINA-concurrency-fixtures.md)
 - [x] [P2 concurrency direction](../specifications/ORDO-N-P2-concurrency-study.md)
-- [ ] Suggested LXIV: ELAPHROS protection, ABI and toolchain
+- [x] ELAPHROS protection, ABI and toolchain (Phase LXIV)
 
 Documentation only; no CPU or SMP kernel implementation, CI or CANON promotion.
 
