@@ -2,6 +2,18 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 7.4 — Phase LXX: cross-architecture OS interoperability
+
+- [x] [System history](interoperabilitas-systematvm-study.md)
+- [x] [Port boundaries](../specifications/CONCORDANTIA-system-port-study.md)
+- [x] [FASCICVLVS T2](../specifications/FASCICVLVS-T2-target-study.md)
+- [x] [C1 service](../specifications/CONCORDANTIA-C1-service-study.md)
+- [x] [Record fixture](../specifications/CONCORDANTIA-record-fixture.md)
+- [x] [INTERPRES L1](../specifications/INTERPRES-L1-compatibility-study.md)
+- [ ] Suggested LXXI: MENTIS language models and AI infrastructure
+
+Documentation only; no OS port, executable, CI or CANON promotion.
+
 ## 7.3 — Phase LXIX: mature language and runtime contracts
 
 - [x] [Mature language traditions](lingvae-matvrae-study.md)
@@ -9,7 +21,7 @@
 - [x] [FI-S2](../specifications/FI-S2-typed-lowering-study.md)
 - [x] [LOGIKE L1](../specifications/LOGIKE-L1-study.md)
 - [x] [VITA R1](../specifications/VITA-R1-runtime-study.md)
-- [ ] Suggested LXX: cross-architecture OS interoperability
+- [x] Cross-architecture OS interoperability (Phase LXX)
 
 Documentation only; no compiler, runtime, CI or CANON promotion.
 
