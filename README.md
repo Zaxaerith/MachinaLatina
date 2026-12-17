@@ -1,4 +1,20 @@
 # Machina Latina
+
+<p align="center"><img src="docs/media/banner.svg" alt="Machina Latina — Duae Linguae, Una Machina" width="100%"></p>
+
+<p align="center"><strong>Two languages. One computing civilization. An alternate history of digital technology.</strong></p>
+
+<p align="center">
+  <img alt="Research: alternate history" src="https://img.shields.io/badge/research-alternate%20history-917645?style=flat-square">
+  <img alt="Timeline B" src="https://img.shields.io/badge/setting-Timeline%20B-625e53?style=flat-square">
+  <a href="LICENSE"><img alt="Documentation: CC BY 4.0" src="https://img.shields.io/badge/docs-CC%20BY%204.0-506779?style=flat-square"></a>
+  <a href="LICENSE-CODE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-506779?style=flat-square"></a>
+</p>
+<p align="center"><a href="docs/chronology.md"><strong>Chronology</strong></a> · <a href="docs/historia-machinae-latinae-1954-2026.md">Computing history</a> · <a href="specifications/">Specifications</a> · <a href="docs/decisions.md">Design decisions</a></p>
+<p align="center">Character encodings · Instruction sets · Operating systems · Programming languages · Networks</p>
+
+---
+
 ### Duae Linguae, Una Machina — Two Languages, One Computing Civilization
 
 > **Speculative alternate history, not a reconstruction of actual Roman computers.**  
