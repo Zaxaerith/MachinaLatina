@@ -2,6 +2,17 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 7.6 — Phase LXXII: quantum computing and classical verification
+
+- [x] [Quantum history](compvtatio-qvantica-study.md)
+- [x] [QVBIT Q1](../specifications/QVANTVM-Q1-circuit-study.md)
+- [x] [CIRCVITVS C1](../specifications/QVANTVM-CIRCVITVS-C1-study.md)
+- [x] [LOGIKE V1](../specifications/QVANTVM-LOGIKE-V1-study.md)
+- [x] [Hybrid host](../specifications/QVANTVM-hybrid-host-study.md)
+- [ ] Suggested LXXIII: optics, chiplets and data movement
+
+Documentation only; no quantum hardware, simulator implementation, CI or CANON promotion.
+
 ## 7.5 — Phase LXXI: AI models and infrastructure
 
 - [x] [AI history](mens-artificialis-study.md)
@@ -9,7 +20,7 @@
 - [x] [MODELLVM M1](../specifications/MENTIS-MODELLVM-M1-study.md)
 - [x] [COMPVTVS C1](../specifications/MENTIS-COMPVTVS-C1-study.md)
 - [x] [COLLEGIVM A1](../specifications/MENTIS-COLLEGIVM-A1-study.md)
-- [ ] Suggested LXXII: quantum computing and classical verification
+- [x] Quantum computing and classical verification (Phase LXXII)
 
 Documentation only; no trained model, runtime, CI or CANON promotion.
 

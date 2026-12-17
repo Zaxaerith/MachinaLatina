@@ -34,6 +34,10 @@ Instead of translating modern English keywords after the fact, this project asks
 
 项目遵循 **Timeline B**：不是默认现实中的 ASCII、Unix、x86、C 等标准必然出现，而是保持物理学与计算理论大致同步，让标准化历史独立演化。
 
+## Phase LXXII — COMPVTATIO QVANTICA
+
+[Quantum history](docs/compvtatio-qvantica-study.md), [QVBIT Q1](specifications/QVANTVM-Q1-circuit-study.md), [CIRCVITVS C1](specifications/QVANTVM-CIRCVITVS-C1-study.md), [LOGIKE V1](specifications/QVANTVM-LOGIKE-V1-study.md) and [hybrid host](specifications/QVANTVM-hybrid-host-study.md) propose exact ideal circuits and bounded classical-device interaction. DRAFT; no quantum hardware, simulator implementation, CI or CANON promotion.
+
 ## Phase LXXI — MENS ARTIFICIALIS
 
 [AI history](docs/mens-artificialis-study.md), [ATTENTIO A1](specifications/MENTIS-ATTENTIO-A1-study.md), [MODELLVM M1](specifications/MENTIS-MODELLVM-M1-study.md), [COMPVTVS C1](specifications/MENTIS-COMPVTVS-C1-study.md) and [COLLEGIVM A1](specifications/MENTIS-COLLEGIVM-A1-study.md) propose bounded model, inference, capacity and local agent contracts. DRAFT; no trained model, runtime, CI or CANON promotion.
