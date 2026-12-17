@@ -2,6 +2,17 @@
 
 **Approach since 2026-11-23:** **documentary alternate-history research first**; preserve earlier experimental source as reference material. The automatic GitHub Actions conformance workflow was removed and is not to be reinstated without an explicit new decision. Historical code/test items below are archival milestones, not a request to restart CI.
 
+## 7.5 — Phase LXXI: AI models and infrastructure
+
+- [x] [AI history](mens-artificialis-study.md)
+- [x] [ATTENTIO A1](../specifications/MENTIS-ATTENTIO-A1-study.md)
+- [x] [MODELLVM M1](../specifications/MENTIS-MODELLVM-M1-study.md)
+- [x] [COMPVTVS C1](../specifications/MENTIS-COMPVTVS-C1-study.md)
+- [x] [COLLEGIVM A1](../specifications/MENTIS-COLLEGIVM-A1-study.md)
+- [ ] Suggested LXXII: quantum computing and classical verification
+
+Documentation only; no trained model, runtime, CI or CANON promotion.
+
 ## 7.4 — Phase LXX: cross-architecture OS interoperability
 
 - [x] [System history](interoperabilitas-systematvm-study.md)
@@ -10,7 +21,7 @@
 - [x] [C1 service](../specifications/CONCORDANTIA-C1-service-study.md)
 - [x] [Record fixture](../specifications/CONCORDANTIA-record-fixture.md)
 - [x] [INTERPRES L1](../specifications/INTERPRES-L1-compatibility-study.md)
-- [ ] Suggested LXXI: MENTIS language models and AI infrastructure
+- [x] MENTIS language models and AI infrastructure (Phase LXXI)
 
 Documentation only; no OS port, executable, CI or CANON promotion.
 
